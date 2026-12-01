@@ -59,7 +59,7 @@ libc = "0.2"
 statrs = "0.19"
 
 # Timestamps (replaces the unmaintained chrono)
-jiff = { version = "0.2", features = ["serde"] }
+jiff = { version = "1.0", features = ["serde"] }
 
 [dev-dependencies]
 tempfile = "3.27"

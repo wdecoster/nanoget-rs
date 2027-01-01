@@ -29,7 +29,7 @@ flate2 = "1.1"
 bzip2 = "0.6"
 
 # BAM/SAM/CRAM file handling
-rust-htslib = "1.0"
+rust-htslib = "2.0"
 
 # FASTQ/FASTA parsing
 bio = "4.0"
